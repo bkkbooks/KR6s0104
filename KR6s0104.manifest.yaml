@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6s0104/v1
 canonical_location: https://kanripo.org/bkk/KR6s0104/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 閱藏知津
   identifiers:
-    alt_id:
-    - J31nB271
+    krp: KR6s0104
+    cbeta: J31nB271
+    cbeta_old_id: J31nB271
+    authorityid: CA0004965
+    json_key: JB271
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J31/J31nB271.xml
@@ -15,661 +18,281 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 嘉興
-  label: 嘉興
-  source_xml_id: wit.orig
-- short: J
+- {short: 嘉興, label: 嘉興, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6s0104_000.yaml, hash: 'sha256:093453d98f736cc5b2cf3d5b96d4a31c94e539193508281d5ec8a86eca10bd3b'}
-  - {seq: 2, filename: KR6s0104_002.yaml, hash: 'sha256:df7a5f9dc89763ec2de932240d346cc11b5132c8d07bcdc5eab9e4bd57746c59'}
-  - {seq: 3, filename: KR6s0104_003.yaml, hash: 'sha256:9e38a9614cc136e5c890ca2e284ca8a87c798ada636439cc6391cff5e5d702af'}
-  - {seq: 4, filename: KR6s0104_004.yaml, hash: 'sha256:af74d270019bb393e9e51d62364208960dc4742acc107b3594adeb640f929c47'}
-  - {seq: 5, filename: KR6s0104_005.yaml, hash: 'sha256:e6ce8bcc607986e3da0babbadddc7cb0126d205fd531e981547ad1328915ff2d'}
-  - {seq: 6, filename: KR6s0104_006.yaml, hash: 'sha256:f4dcc3b6b36fc1bd76704429dc49fe23e7fbfdb59eaba07f961052e6d6da2b43'}
-  - {seq: 2, filename: KR6s0104_002.yaml, hash: 'sha256:df7a5f9dc89763ec2de932240d346cc11b5132c8d07bcdc5eab9e4bd57746c59'}
-  - {seq: 3, filename: KR6s0104_003.yaml, hash: 'sha256:9e38a9614cc136e5c890ca2e284ca8a87c798ada636439cc6391cff5e5d702af'}
-  - {seq: 4, filename: KR6s0104_004.yaml, hash: 'sha256:af74d270019bb393e9e51d62364208960dc4742acc107b3594adeb640f929c47'}
-  - {seq: 5, filename: KR6s0104_005.yaml, hash: 'sha256:e6ce8bcc607986e3da0babbadddc7cb0126d205fd531e981547ad1328915ff2d'}
+  - {seq: 0, filename: KR6s0104_000.yaml, hash: 'sha256:b2acf83c7fc7cee7ad1724be9c12f6bf14f3a484577c083f358e7308ed72bc1b'}
+  - {seq: 2, filename: KR6s0104_002.yaml, hash: 'sha256:432fa325b9a2960f8f9d3b166fa3e0707c949ba9018f38c5fcfac1bf1795da0f'}
+  - {seq: 3, filename: KR6s0104_003.yaml, hash: 'sha256:c03eab7674b14429aeae3d6086130a059f540e26a428ab86c4373a86a8dfac49'}
+  - {seq: 4, filename: KR6s0104_004.yaml, hash: 'sha256:cdb94ec85d6d395633f2944311f42e96b099833cb7660b86eef3e58ada0d1eac'}
+  - {seq: 5, filename: KR6s0104_005.yaml, hash: 'sha256:b9b0b052f684290af05951fb5cb27345e6ce8469d6f2b8032dde524e83ec6f74'}
+  - {seq: 6, filename: KR6s0104_006.yaml, hash: 'sha256:13509cab1de5ad2bd7376ef6215816cb960be4a9cff639453f92438aabbfb7a1'}
+  - {seq: 7, filename: KR6s0104_007.yaml, hash: 'sha256:9436dd16adc64d05089bd9bf179179a64f306c4a5c1d2b9b79b3e7408f5df58e'}
+  - {seq: 8, filename: KR6s0104_008.yaml, hash: 'sha256:bcc6e11b1a1ae6c5fcb391ae4af50b8c6b25f9528381cc62e8fe82ebf0c9cf3c'}
+  - {seq: 9, filename: KR6s0104_009.yaml, hash: 'sha256:344551346f053fa906753573a246a079fea6609b152b3cb6a9d89cafb1594649'}
+  - {seq: 10, filename: KR6s0104_010.yaml, hash: 'sha256:a9ce28f2c87d359162b92b7f0cb02273d3304694d5a4e10021e3a3d0561e1a83'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0104_000.markers.yaml, hash: 'sha256:7904ff80122c63050f602609843ced5b19341d248098b9f10615f5479dd1e6c3'}
-  - {seq: 2, role: markers, filename: assets/KR6s0104_002.markers.yaml, hash: 'sha256:e56b6133168e21cfcc79ed775d6480800e6af728ef72eae6f767946ed4f8ebd3'}
-  - {seq: 3, role: markers, filename: assets/KR6s0104_003.markers.yaml, hash: 'sha256:ab1685ee0cfb53fcf641de5ad6eade201c2d71ec05873f792f1c34ba7b2da485'}
-  - {seq: 4, role: markers, filename: assets/KR6s0104_004.markers.yaml, hash: 'sha256:3961f6c6d3cccfa8677f00ef4a3acc3ab14c52efc9ac93ae09101d285bd836ec'}
-  - {seq: 5, role: markers, filename: assets/KR6s0104_005.markers.yaml, hash: 'sha256:21126d80347625c721eccf84f5f32a2635afb4f19b91c18b8ce64a556f1dc84c'}
-  - {seq: 6, role: markers, filename: assets/KR6s0104_006.markers.yaml, hash: 'sha256:f375e376515c58302aebc35d8c890bbb229a77caa9bc4880d81ad2aa65214ae8'}
+  - {seq: 0, role: markers, filename: assets/KR6s0104_000.markers.yaml, hash: 'sha256:166b4d7c4f5b48295fac3b95ead15bd78d1b139ae97f2bd65188f2ead9690d04'}
+  - {seq: 2, role: markers, filename: assets/KR6s0104_002.markers.yaml, hash: 'sha256:6eb03dd43cf9761a81e0f44958bdd2341fdc80c91df3902ed6b461ae97174a5a'}
+  - {seq: 3, role: markers, filename: assets/KR6s0104_003.markers.yaml, hash: 'sha256:f35e51e3d8fc717697ea66de6c249dd5d5f14abbd99253da9c57c937ae9261c3'}
+  - {seq: 4, role: markers, filename: assets/KR6s0104_004.markers.yaml, hash: 'sha256:980433654cf9d6889509bee1a46969a984df549a59a8e53f4a5284aeb295ac2b'}
+  - {seq: 5, role: markers, filename: assets/KR6s0104_005.markers.yaml, hash: 'sha256:8d65cde1026e2c35f69ffab819174f8ef560d09ebc441f1b9b0566d689e1d25a'}
+  - {seq: 6, role: markers, filename: assets/KR6s0104_006.markers.yaml, hash: 'sha256:b610a768d838f289bb6596a34876eeb7bc71d041cec4eae8455ee0113629a6d6'}
+  - {seq: 7, role: markers, filename: assets/KR6s0104_007.markers.yaml, hash: 'sha256:1efcf6aabe3a835b707a43338adb7c0f04102d0ea8210e6ba2a5a507f5413dea'}
+  - {seq: 8, role: markers, filename: assets/KR6s0104_008.markers.yaml, hash: 'sha256:3c6f1d2d464b4a0397e86edde45367a64ecae58bf37ac067e957ee152b12f98a'}
+  - {seq: 9, role: markers, filename: assets/KR6s0104_009.markers.yaml, hash: 'sha256:771cd1229418c0b2e0a0e72aec4403b9438fe55b06f487f2ab600e9ac07b7fe7'}
+  - {seq: 10, role: markers, filename: assets/KR6s0104_010.markers.yaml, hash: 'sha256:65a1379826d5a6581ae789e33b89cc0b4245c3732a489b4a75375046d09c9112'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6s0104_J_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6s0104_J_000-mulu-1, span: [front, 0, 0]}
   label: 敘
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6s0104_J_000-mulu-2
-    span:
-    - front
-    - 649
-    - 649
+- ref: {seq: 0, marker_id: KR6s0104_J_000-mulu-2, span: [front, 649, 649]}
   label: 緣起
   type: mulu
   level: 1
-- ref:
-    seq: 0
-    marker_id: KR6s0104_J_000-mulu-3
-    span:
-    - front
-    - 1013
-    - 1013
+- ref: {seq: 0, marker_id: KR6s0104_J_000-mulu-3, span: [front, 1013, 1013]}
   label: 凡例
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-juan-start
-    span:
-    - body
-    - 0
-    - 5265
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-juan-start, span: [body, 0, 5265]}
   label: 閱藏知津總目卷第一
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-mulu-1, span: [body, 10, 10]}
   label: 總目
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-mulu-2
-    span:
-    - body
-    - 68
-    - 68
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-mulu-2, span: [body, 68, 68]}
   label: 第一經藏
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-mulu-3
-    span:
-    - body
-    - 68
-    - 68
+  level: 2
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-mulu-3, span: [body, 68, 68]}
   label: 一大乘經
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-mulu-4
-    span:
-    - body
-    - 94
-    - 94
+  level: 3
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-mulu-4, span: [body, 94, 94]}
   label: 一華嚴部
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-mulu-5
-    span:
-    - body
-    - 533
-    - 533
+  level: 4
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-mulu-5, span: [body, 533, 533]}
   label: 二方等部
   type: mulu
-  level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_1a-mulu-6
-    span:
-    - body
-    - 546
-    - 546
+  level: 4
+- ref: {seq: 2, marker_id: KR6s0104_J_1a-mulu-6, span: [body, 546, 546]}
   label: 方等顯說部
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6s0104_J_1b-juan-start
-    span:
-    - body
-    - 0
-    - 6494
+  level: 5
+- ref: {seq: 3, marker_id: KR6s0104_J_1b-juan-start, span: [body, 0, 6494]}
   label: 閱藏知津總目卷第二
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6s0104_J_1b-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 3, marker_id: KR6s0104_J_1b-mulu-1, span: [body, 10, 10]}
   label: 方等密咒部
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6s0104_J_1b-mulu-2
-    span:
-    - body
-    - 22
-    - 22
+  level: 5
+- ref: {seq: 3, marker_id: KR6s0104_J_1b-mulu-2, span: [body, 22, 22]}
   label: 一密咒經
   type: mulu
-  level: 1
-- ref:
-    seq: 3
-    marker_id: KR6s0104_J_1b-mulu-3
-    span:
-    - body
-    - 4938
-    - 4938
+  level: 6
+- ref: {seq: 3, marker_id: KR6s0104_J_1b-mulu-3, span: [body, 4938, 4938]}
   label: 二密咒儀軌
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-juan-start
-    span:
-    - body
-    - 0
-    - 5922
+  level: 6
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-juan-start, span: [body, 0, 5922]}
   label: 閱藏知津總目卷第三
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-1, span: [body, 10, 10]}
   label: 三般若部
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-2
-    span:
-    - body
-    - 428
-    - 428
+  level: 4
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-2, span: [body, 428, 428]}
   label: 四法華部
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-3
-    span:
-    - body
-    - 590
-    - 590
+  level: 4
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-3, span: [body, 590, 590]}
   label: 五涅槃部
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-4
-    span:
-    - body
-    - 790
-    - 790
+  level: 4
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-4, span: [body, 790, 790]}
   label: 二小乘經
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-5
-    span:
-    - body
-    - 4595
-    - 4595
+  level: 3
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-5, span: [body, 4595, 4595]}
   label: 第二律藏
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-6
-    span:
-    - body
-    - 4609
-    - 4609
+  level: 2
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-6, span: [body, 4609, 4609]}
   label: 一大乘律
   type: mulu
-  level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_1c-mulu-7
-    span:
-    - body
-    - 4980
-    - 4980
+  level: 3
+- ref: {seq: 4, marker_id: KR6s0104_J_1c-mulu-7, span: [body, 4980, 4980]}
   label: 二小乘律
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-juan-start
-    span:
-    - body
-    - 0
-    - 6816
+  level: 3
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-juan-start, span: [body, 0, 6816]}
   label: 閱藏知津總目卷第四
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-1, span: [body, 10, 10]}
   label: 第三論藏
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-2
-    span:
-    - body
-    - 24
-    - 24
+  level: 2
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-2, span: [body, 24, 24]}
   label: 一大乘論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-3
-    span:
-    - body
-    - 42
-    - 42
+  level: 3
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-3, span: [body, 42, 42]}
   label: 一釋經論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-4
-    span:
-    - body
-    - 54
-    - 54
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-4, span: [body, 54, 54]}
   label: 一西土大乘釋經論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-5
-    span:
-    - body
-    - 633
-    - 633
+  level: 5
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-5, span: [body, 633, 633]}
   label: 二此土大乘釋經論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-6
-    span:
-    - body
-    - 1177
-    - 1177
+  level: 5
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-6, span: [body, 1177, 1177]}
   label: 二宗經論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-7
-    span:
-    - body
-    - 1189
-    - 1189
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-7, span: [body, 1189, 1189]}
   label: 一西土大乘宗經論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-8
-    span:
-    - body
-    - 2477
-    - 2477
+  level: 5
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-8, span: [body, 2477, 2477]}
   label: 二此土大乘宗經論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-9
-    span:
-    - body
-    - 2650
-    - 2650
+  level: 5
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-9, span: [body, 2650, 2650]}
   label: 三諸論釋
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-10
-    span:
-    - body
-    - 2662
-    - 2662
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-10, span: [body, 2662, 2662]}
   label: 一西土大乘諸論釋
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-11
-    span:
-    - body
-    - 2805
-    - 2805
+  level: 5
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-11, span: [body, 2805, 2805]}
   label: 二此土大乘諸論釋
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-12
-    span:
-    - body
-    - 3125
-    - 3125
+  level: 5
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-12, span: [body, 3125, 3125]}
   label: 二小乘論
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-13
-    span:
-    - body
-    - 3812
-    - 3812
+  level: 3
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-13, span: [body, 3812, 3812]}
   label: 第四雜藏
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-14
-    span:
-    - body
-    - 3828
-    - 3828
+  level: 2
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-14, span: [body, 3828, 3828]}
   label: 一西土撰述
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-15
-    span:
-    - body
-    - 4557
-    - 4557
+  level: 3
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-15, span: [body, 4557, 4557]}
   label: 二此方撰述(分十五科)
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-16
-    span:
-    - body
-    - 4566
-    - 4566
+  level: 3
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-16, span: [body, 4566, 4566]}
   label: 一懺儀
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-17
-    span:
-    - body
-    - 4783
-    - 4783
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-17, span: [body, 4783, 4783]}
   label: 二淨土
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-18
-    span:
-    - body
-    - 4836
-    - 4836
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-18, span: [body, 4836, 4836]}
   label: 三台宗
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-19
-    span:
-    - body
-    - 5001
-    - 5001
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-19, span: [body, 5001, 5001]}
   label: 四禪宗
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-20
-    span:
-    - body
-    - 5279
-    - 5279
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-20, span: [body, 5279, 5279]}
   label: 五賢首宗
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-21
-    span:
-    - body
-    - 5415
-    - 5415
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-21, span: [body, 5415, 5415]}
   label: 六慈恩宗
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-22
-    span:
-    - body
-    - 5444
-    - 5444
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-22, span: [body, 5444, 5444]}
   label: 七密宗
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-23
-    span:
-    - body
-    - 5484
-    - 5484
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-23, span: [body, 5484, 5484]}
   label: 八律宗
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-24
-    span:
-    - body
-    - 5550
-    - 5550
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-24, span: [body, 5550, 5550]}
   label: 九纂集
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-25
-    span:
-    - body
-    - 5692
-    - 5692
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-25, span: [body, 5692, 5692]}
   label: 十傳記
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-26
-    span:
-    - body
-    - 5866
-    - 5866
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-26, span: [body, 5866, 5866]}
   label: 十一護教
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-27
-    span:
-    - body
-    - 6065
-    - 6065
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-27, span: [body, 6065, 6065]}
   label: 十二音義
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-28
-    span:
-    - body
-    - 6126
-    - 6126
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-28, span: [body, 6126, 6126]}
   label: 十三目錄
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-29
-    span:
-    - body
-    - 6320
-    - 6320
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-29, span: [body, 6320, 6320]}
   label: 十四序讚詩歌
   type: mulu
-  level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_1d-mulu-30
-    span:
-    - body
-    - 6390
-    - 6390
+  level: 4
+- ref: {seq: 5, marker_id: KR6s0104_J_1d-mulu-30, span: [body, 6390, 6390]}
   label: 十五應收入藏此土撰述
   type: mulu
-  level: 1
-- ref:
-    seq: 6
-    marker_id: KR6s0104_J_1f-juan-start
-    span:
-    - body
-    - 0
-    - 4223
+  level: 4
+- ref: {seq: 6, marker_id: KR6s0104_J_1f-juan-start, span: [body, 0, 4223]}
   label: 閱藏知津卷第一
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6s0104_J_1f-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 6, marker_id: KR6s0104_J_1f-mulu-1, span: [body, 10, 10]}
   label: 大乘經藏　華嚴部第一
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_002-juan-start
-    span:
-    - body
-    - 0
-    - 7742
+- ref: {seq: 7, marker_id: KR6s0104_J_002-juan-start, span: [body, 0, 7742]}
   label: 閱藏知津卷第二
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6s0104_J_002-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 7, marker_id: KR6s0104_J_002-mulu-1, span: [body, 10, 10]}
   label: 大乘經藏　方等部第二之一
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6s0104_J_003-juan-start
-    span:
-    - body
-    - 0
-    - 5789
+- ref: {seq: 8, marker_id: KR6s0104_J_003-juan-start, span: [body, 0, 5789]}
   label: 閱藏知津卷第三
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6s0104_J_003-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 8, marker_id: KR6s0104_J_003-mulu-1, span: [body, 10, 10]}
   label: 大乘經藏　方等部第二之二
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_004-juan-start
-    span:
-    - body
-    - 0
-    - 8710
+- ref: {seq: 9, marker_id: KR6s0104_J_004-juan-start, span: [body, 0, 8710]}
   label: 閱藏知津卷第四
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6s0104_J_004-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 9, marker_id: KR6s0104_J_004-mulu-1, span: [body, 10, 10]}
   label: 大乘經藏　方等部第二之三
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_005-juan-start
-    span:
-    - body
-    - 0
-    - 8132
+- ref: {seq: 10, marker_id: KR6s0104_J_005-juan-start, span: [body, 0, 8132]}
   label: 閱藏知津卷第五
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6s0104_J_005-mulu-1
-    span:
-    - body
-    - 10
-    - 10
+- ref: {seq: 10, marker_id: KR6s0104_J_005-mulu-1, span: [body, 10, 10]}
   label: 大乘經藏　方等部第二之四
   type: mulu
   level: 1
-hash: sha256:e2336e3cda8f14fb6174f7f719b058e0e953d7ccda13b2924a3877de1c5607a0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:a8db4732cb6d92545bfa36b7513abc106cf7aa430bde71ed0189ff5b46cec109

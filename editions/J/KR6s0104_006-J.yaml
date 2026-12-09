@@ -8,7 +8,7 @@ body:
   hash: sha256:2a912b5f0e4e66613e1d43a12b360f0a9fb7a5e022cf37b528e4ea5f5f6461d2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 閱藏知津卷第一, id: KR6s0104_J_1f-juan-start, juan_n: 1f, jhead: 閱藏知津卷第一}
-  - {type: 其他, offset: 10, content: 大乘經藏　華嚴部第一, id: KR6s0104_J_1f-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 10, content: 大乘經藏　華嚴部第一, id: KR6s0104_J_1f-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4223, content: 閱藏知津卷第一, id: KR6s0104_J_1f-juan-end, juan_n: 1f, jhead: 閱藏知津卷第一}
 metadata:
   title: 閱藏知津
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J31/J31nB271.xml
     old_id: J31nB271
-hash: sha256:f1e106d61bfd72638205ba38c76bb960aad58ed2812433efe06633e79555f0b2
+hash: sha256:13509cab1de5ad2bd7376ef6215816cb960be4a9cff639453f92438aabbfb7a1
